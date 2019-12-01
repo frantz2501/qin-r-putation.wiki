@@ -2,7 +2,10 @@
 
 ## Les héros du clan du panda rayonnant 亮熊猫
 
-Hei Lu
+* 黑鹭, Hei Lu, le Héron noir (BS)
+* Za Zhong Ren, le batard bienveillant (B2)
+* Dang Ping, double vouge (Raph)
+* 笑虎, Xiao Hu, le tigre rieur (Bruno)
 
 ## Le clan du dragon de rivières 河龙
 
