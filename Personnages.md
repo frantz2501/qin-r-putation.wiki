@@ -12,7 +12,7 @@ Hei Lu
 
 * Mo Zhong, le fils
 
-![](https://www.creativeuncut.com/gallery-26/art/dw8-liu-bei.jpg)
+![](https://i.pinimg.com/originals/e1/c0/93/e1c0931abfdf3d94d53428b7a5d46225.jpg)
 
 * Mo Ying, la fille
 * Su Wo ele Musculeux, champion et garde-du-corps
