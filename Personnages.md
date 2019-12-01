@@ -10,7 +10,7 @@ Mo Dai, le chef et patriarche
 
 Mo Zhong, le fils
 
-![Mo Zhong](http://s1104.photobucket.com/user/truenotme/media/Dynasty%20Warriors%20Series/DW8/LiuBeiDW8Render.png.html)
+![](https://www.pinterest.com/pin/568086940499532008/)
 
 Mo Ying, la fille
 Su Wo ele Musculeux, champion et garde-du-corps
