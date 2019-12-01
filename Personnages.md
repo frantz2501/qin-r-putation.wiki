@@ -10,7 +10,7 @@ Mo Dai, le chef et patriarche
 
 Mo Zhong, le fils
 
-![](https://www.pinterest.com/pin/568086940499532008/)
+![](https://i.pinimg.com/564x/4c/c1/3f/4cc13f38d53fdb55958b8da4f4b020f9.jpg)
 
 Mo Ying, la fille
 Su Wo ele Musculeux, champion et garde-du-corps
